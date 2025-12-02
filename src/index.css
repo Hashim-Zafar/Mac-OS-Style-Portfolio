@@ -43,7 +43,7 @@ body {
     }
   }
   #finder {
-    @apply top-32 left-1/12 w-xl h-[50%] shadow-2xl drop-shadow-2xl flex flex-row rounded-t-[8px] border overflow-hidden;
+    @apply top-32 left-1/12 w-2xl h-[60%] shadow-2xl drop-shadow-2xl flex flex-row rounded-t-[8px] border overflow-hidden font-georama;
   }
   #sidebar {
     @apply bg-[#323232F2] flex flex-col items-start px-2 py-4 w-[150px];

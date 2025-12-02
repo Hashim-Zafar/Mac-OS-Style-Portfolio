@@ -4,6 +4,7 @@ import Navbar from "./pages/Navbar";
 import gsap from "gsap";
 import { Draggable } from "gsap/Draggable";
 import TerminalWindow from "./components/Terminal";
+import FinderWindow from "./components/Finder";
 gsap.registerPlugin(Draggable);
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
         <Navbar />
         <Hero />
         <TerminalWindow />
+        <FinderWindow />
       </section>
 
       {/* Small screens: show a dark fullscreen message */}

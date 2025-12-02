@@ -1,3 +1,8 @@
+import About from "../components/FinderComponents/About";
+import Resume from "../components/FinderComponents/Resume";
+import Work from "../components/FinderComponents/Work";
+import ProjectDisplay from "../components/FinderComponents/ProjectDisplay";
+
 export const navLinks = [
   {
     id: 1,
@@ -88,14 +93,29 @@ export const techStack = [
   { id: "devTools", name: "Dev Tools", stack: "Git , GitHub , Docker" },
 ];
 
-export const FinderSideBar = [
-  { name: "Resume", img: "icons/file.svg" },
-  { name: "About me", img: "icons/info.svg" },
-  { name: "Work", img: "icons/work.svg" },
+export const projects = [
+  {
+    id: "Project 1",
+    name: "PrepWise",
+    description: "",
+    screenshot: "images/project-1.png",
+  },
+  {
+    id: "Project 2",
+    name: "BrainWave",
+    description: "",
+    screenshot: "images/project-2.png",
+  },
+  {
+    id: "Project 3",
+    name: "Velvet Pour",
+    description: "",
+    screenshot: "images/project-2.png",
+  },
 ];
 
-export const Projects = [
-  { name: "PrepWise" },
-  { name: "BrainWave" },
-  { name: "Velvet Pour" },
+export const sidebarItems = [
+  { id: "about", name: "About Me", img: "icons/info.svg", component: About }, // static component
+  { id: "resume", name: "Resume", img: "icons/file.svg", component: Resume }, // static component
+  { id: "work", name: "Work", img: "icons/work.svg", component: Work }, // static component
 ];
